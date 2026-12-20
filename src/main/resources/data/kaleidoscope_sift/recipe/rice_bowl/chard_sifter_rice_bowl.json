@@ -1,0 +1,9 @@
+{
+  "type": "kaleidoscope_cookery:rice_bowl",
+  "ingredient": "kaleidoscope_sift:chard_sifter_stir_fry",
+  "category": "misc",
+  "result": {
+    "id": "kaleidoscope_sift:chard_sifter_rice_bowl",
+    "count": 1
+  }
+}

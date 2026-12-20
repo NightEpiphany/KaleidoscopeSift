@@ -1,0 +1,12 @@
+{
+  "type": "kaleidoscope_tavern:barrel",
+  "carrier": "kaleidoscope_tavern:empty_bottle",
+  "fluid": "kaleidoscope_tavern:ice_grape_juice",
+  "ingredients": [
+    "kaleidoscope_sift:saucer_petal"
+  ],
+  "result": {
+    "id": "kaleidoscope_sift:watchkeepers_blue",
+    "count": 1
+  }
+}

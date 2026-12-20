@@ -1,0 +1,13 @@
+{
+  "type": "kaleidoscope_sift:eight_note_feast",
+  "pattern": [
+    "RMS",
+    " C "
+  ],
+  "key": {
+    "R": "kaleidoscope_sift:steamed_chard_roll",
+    "M": "kaleidoscope_sift:sweet_and_sour_slabber",
+    "S": "kaleidoscope_sift:snowcap_nuzzle_pot",
+    "C": "kaleidoscope_sift:willow_caddy"
+  }
+}

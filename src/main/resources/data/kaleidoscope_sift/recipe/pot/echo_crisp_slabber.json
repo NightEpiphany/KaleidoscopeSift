@@ -1,0 +1,18 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "ingredients": [
+    "the_sift:raw_slabber_meat",
+    "the_sift:raw_slabber_meat",
+    "the_sift:blubby_berries",
+    "the_sift:blubby_berries",
+    "kaleidoscope_cookery:flour",
+    "kaleidoscope_sift:sculk_stamen"
+  ],
+  "carrier": "minecraft:bowl",
+  "stir_fry_count": 6,
+  "time": 420,
+  "result": {
+    "id": "kaleidoscope_sift:echo_crisp_slabber",
+    "count": 1
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "block.eight_note_feast.bite_1": {
+    "subtitle": "subtitles.kaleidoscope_sift.feast.bite_1",
+    "sounds": [
+      "kaleidoscope_sift:block/feast/bowl"
+    ]
+  },
+  "block.eight_note_feast.bite_2": {
+    "subtitle": "subtitles.kaleidoscope_sift.feast.bite_2",
+    "sounds": [
+      "kaleidoscope_sift:block/feast/bowl"
+    ]
+  },
+  "block.eight_note_feast.bite_3": {
+    "subtitle": "subtitles.kaleidoscope_sift.feast.bite_3",
+    "sounds": [
+      "kaleidoscope_sift:block/feast/bowl"
+    ]
+  },
+  "block.eight_note_feast.bite_4": {
+    "subtitle": "subtitles.kaleidoscope_sift.feast.bite_4",
+    "sounds": [
+      "kaleidoscope_sift:block/feast/bowl"
+    ]
+  },
+  "block.eight_note_feast.bite_5": {
+    "subtitle": "subtitles.kaleidoscope_sift.feast.bite_5",
+    "sounds": [
+      "kaleidoscope_sift:block/feast/bowl"
+    ]
+  },
+  "block.eight_note_feast.bite_6": {
+    "subtitle": "subtitles.kaleidoscope_sift.feast.bite_6",
+    "sounds": [
+      "kaleidoscope_sift:block/feast/bowl"
+    ]
+  },
+  "block.eight_note_feast.bite_7": {
+    "subtitle": "subtitles.kaleidoscope_sift.feast.bite_7",
+    "sounds": [
+      "kaleidoscope_sift:block/feast/bowl"
+    ]
+  },
+  "block.eight_note_feast.bite_8": {
+    "subtitle": "subtitles.kaleidoscope_sift.feast.bite_8",
+    "sounds": [
+      "kaleidoscope_sift:block/feast/bowl"
+    ]
+  },
+  "block.eight_note_feast.echo": {
+    "subtitle": "subtitles.kaleidoscope_sift.feast.echo",
+    "sounds": [
+      "kaleidoscope_sift:block/feast/echo"
+    ]
+  },
+  "block.eight_note_feast.glass": {
+    "subtitle": "subtitles.kaleidoscope_sift.feast.glass",
+    "sounds": [
+      "kaleidoscope_sift:block/feast/glass"
+    ]
+  }
+}

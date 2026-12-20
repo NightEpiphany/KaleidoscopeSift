@@ -1,0 +1,18 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "ingredients": [
+    "kaleidoscope_sift:chard_leaf_slice",
+    "kaleidoscope_sift:chard_leaf_slice",
+    "the_sift:blubby_berries",
+    "the_sift:blubby_berries",
+    "kaleidoscope_sift:saucer_petal",
+    "kaleidoscope_sift:saucer_petal"
+  ],
+  "carrier": "minecraft:bowl",
+  "stir_fry_count": 3,
+  "time": 300,
+  "result": {
+    "id": "kaleidoscope_sift:clearing_salad",
+    "count": 1
+  }
+}

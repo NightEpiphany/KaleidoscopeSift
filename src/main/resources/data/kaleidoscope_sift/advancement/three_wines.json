@@ -1,0 +1,151 @@
+{
+  "parent": "kaleidoscope_sift:berry_sifter_bites",
+  "display": {
+    "icon": {
+      "id": "kaleidoscope_sift:coral_rose"
+    },
+    "title": {
+      "translate": "advancements.kaleidoscope_sift.three_wines.title"
+    },
+    "description": {
+      "translate": "advancements.kaleidoscope_sift.three_wines.description"
+    },
+    "frame": "goal"
+  },
+  "criteria": {
+    "whisper_green_4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kaleidoscope_sift:whisper_green",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 4
+            }
+          }
+        ]
+      }
+    },
+    "whisper_green_5": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kaleidoscope_sift:whisper_green",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 5
+            }
+          }
+        ]
+      }
+    },
+    "whisper_green_6": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kaleidoscope_sift:whisper_green",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        ]
+      }
+    },
+    "coral_rose_4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kaleidoscope_sift:coral_rose",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 4
+            }
+          }
+        ]
+      }
+    },
+    "coral_rose_5": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kaleidoscope_sift:coral_rose",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 5
+            }
+          }
+        ]
+      }
+    },
+    "coral_rose_6": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kaleidoscope_sift:coral_rose",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        ]
+      }
+    },
+    "watchkeepers_blue_4": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kaleidoscope_sift:watchkeepers_blue",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 4
+            }
+          }
+        ]
+      }
+    },
+    "watchkeepers_blue_5": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kaleidoscope_sift:watchkeepers_blue",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 5
+            }
+          }
+        ]
+      }
+    },
+    "watchkeepers_blue_6": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kaleidoscope_sift:watchkeepers_blue",
+            "components": {
+              "kaleidoscope_tavern:brew_level": 6
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "whisper_green_4",
+      "whisper_green_5",
+      "whisper_green_6"
+    ],
+    [
+      "coral_rose_4",
+      "coral_rose_5",
+      "coral_rose_6"
+    ],
+    [
+      "watchkeepers_blue_4",
+      "watchkeepers_blue_5",
+      "watchkeepers_blue_6"
+    ]
+  ]
+}

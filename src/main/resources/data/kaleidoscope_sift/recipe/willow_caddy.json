@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "A A",
+    "WNW"
+  ],
+  "key": {
+    "A": "the_sift:ash_willow_planks",
+    "W": "the_sift:overgrown_willow_planks",
+    "N": "minecraft:note_block"
+  },
+  "result": {
+    "id": "kaleidoscope_sift:willow_caddy"
+  }
+}

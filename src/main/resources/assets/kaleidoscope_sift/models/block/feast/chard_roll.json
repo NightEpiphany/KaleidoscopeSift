@@ -1,0 +1,17 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "particle": "kaleidoscope_sift:block/feast_sides",
+    "food": "kaleidoscope_sift:block/feast_food"
+  },
+  "elements": [
+    {
+      "from": [11, 1, 9], "to": [14, 4, 13],
+      "faces": {
+        "up": {"texture": "#food", "uv": [7, 3, 10, 7]},
+        "north": {"texture": "#food", "uv": [10, 3, 13, 6]},
+        "west": {"texture": "#food", "uv": [4, 7, 8, 10]}
+      }
+    }
+  ]
+}

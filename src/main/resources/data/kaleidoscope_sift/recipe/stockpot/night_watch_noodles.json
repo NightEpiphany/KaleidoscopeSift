@@ -1,0 +1,21 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "ingredients": [
+    "the_sift:raw_nuzzle_meat",
+    "the_sift:raw_nuzzle_meat",
+    "kaleidoscope_cookery:raw_noodles",
+    "kaleidoscope_cookery:raw_noodles",
+    "kaleidoscope_sift:dried_blubby_berries",
+    "kaleidoscope_sift:chard_leaf_slice",
+    "kaleidoscope_sift:chard_leaf_slice"
+  ],
+  "soup_base": "minecraft:water",
+  "time": 320,
+  "carrier": "minecraft:bowl",
+  "finished_texture": "kaleidoscope_sift:stockpot/clear_broth",
+  "finished_bubble_color": 15576416,
+  "result": {
+    "id": "kaleidoscope_sift:night_watch_noodles",
+    "count": 2
+  }
+}

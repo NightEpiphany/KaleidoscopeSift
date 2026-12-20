@@ -1,0 +1,11 @@
+{
+  "type": "kaleidoscope_cookery:teapot",
+  "ingredient": "kaleidoscope_sift:whisper_tea_bag",
+  "ingredient_count": 1,
+  "tea_fluid": "minecraft:water",
+  "time": 240,
+  "result": {
+    "id": "kaleidoscope_sift:whisper_tea",
+    "count": 1
+  }
+}

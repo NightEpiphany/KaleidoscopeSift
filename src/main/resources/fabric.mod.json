@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "kaleidoscope_sift",
+	"version": "${version}",
+	"name": "Kaleidoscope Sift",
+	"description": "Three tides, eight notes: share a feast and brew wines from the Sift.",
+	"authors": [
+		"NightEpiphany"
+	],
+	"license": "MIT",
+	"icon": "assets/kaleidoscope_sift/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.moigferdsrte.kaleidoscopesift.KaleidoscopeSift"
+		],
+		"client": [
+			"com.moigferdsrte.kaleidoscopesift.KaleidoscopeSiftClient"
+		],
+		"jei_mod_plugin": [
+			"com.moigferdsrte.kaleidoscopesift.compat.jei.ModJeiPlugin"
+		]
+	},
+	"mixins": [
+		"kaleidoscope_sift.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": ">=0.170.0",
+		"kaleidoscope_cookery": ">=1.7.0.4-fabric",
+		"kaleidoscope_tavern": ">=1.2.0.16-fabric",
+		"the_sift": ">=2.0.6"
+	}
+}

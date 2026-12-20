@@ -1,0 +1,10 @@
+{
+  "type": "kaleidoscope_cookery:chopping_board",
+  "ingredient": "kaleidoscope_sift:chard_leaf",
+  "cut_count": 3,
+  "model_id": "kaleidoscope_sift:chard_leaf",
+  "result": {
+    "id": "kaleidoscope_sift:chard_leaf_slice",
+    "count": 3
+  }
+}

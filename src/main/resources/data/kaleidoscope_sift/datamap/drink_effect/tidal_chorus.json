@@ -1,0 +1,19 @@
+{
+  "item": "kaleidoscope_sift:tidal_chorus",
+  "effects": [
+    [
+      {
+        "effect": "kaleidoscope_sift:hearth_echo",
+        "duration": 420,
+        "amplifier": 0,
+        "probability": 1.0
+      },
+      {
+        "effect": "kaleidoscope_sift:tide_sense",
+        "duration": 420,
+        "amplifier": 0,
+        "probability": 1.0
+      }
+    ]
+  ]
+}

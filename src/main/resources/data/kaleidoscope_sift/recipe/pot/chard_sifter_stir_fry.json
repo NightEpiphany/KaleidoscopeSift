@@ -1,0 +1,18 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "ingredients": [
+    "kaleidoscope_sift:chard_leaf_slice",
+    "kaleidoscope_sift:chard_leaf_slice",
+    "the_sift:raw_sifter_meat",
+    "the_sift:raw_sifter_meat",
+    "kaleidoscope_cookery:green_chili",
+    "kaleidoscope_cookery:green_chili"
+  ],
+  "carrier": "minecraft:bowl",
+  "stir_fry_count": 5,
+  "time": 300,
+  "result": {
+    "id": "kaleidoscope_sift:chard_sifter_stir_fry",
+    "count": 1
+  }
+}

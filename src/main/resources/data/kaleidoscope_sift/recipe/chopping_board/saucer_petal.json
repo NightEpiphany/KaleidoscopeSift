@@ -1,0 +1,10 @@
+{
+  "type": "kaleidoscope_cookery:chopping_board",
+  "ingredient": "the_sift:blue_saucer_bloom",
+  "cut_count": 3,
+  "model_id": "kaleidoscope_sift:saucer_petal",
+  "result": {
+    "id": "kaleidoscope_sift:saucer_petal",
+    "count": 4
+  }
+}

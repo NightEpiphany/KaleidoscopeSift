@@ -1,0 +1,15 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "ingredients": [
+    "the_sift:raw_nuzzle_meat",
+    "kaleidoscope_cookery:green_chili",
+    "kaleidoscope_sift:whisper_floret"
+  ],
+  "carrier": "minecraft:stick",
+  "stir_fry_count": 4,
+  "time": 260,
+  "result": {
+    "id": "kaleidoscope_sift:lamplit_nuzzle_skewer",
+    "count": 1
+  }
+}

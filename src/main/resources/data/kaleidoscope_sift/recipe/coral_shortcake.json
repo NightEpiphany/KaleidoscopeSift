@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "kaleidoscope_sift:dried_blubby_berries",
+    "kaleidoscope_sift:dried_blubby_berries",
+    "kaleidoscope_cookery:flour",
+    "kaleidoscope_cookery:flour",
+    "minecraft:sugar",
+    "#minecraft:eggs"
+  ],
+  "result": {
+    "id": "kaleidoscope_sift:coral_shortcake",
+    "count": 2
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "the_sift:blubby_berries",
+    "the_sift:blubby_berries",
+    "the_sift:cooked_sifter_meat"
+  ],
+  "result": {
+    "id": "kaleidoscope_sift:berry_sifter_bites",
+    "count": 1
+  }
+}

@@ -1,0 +1,129 @@
+{
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"particle": "kaleidoscope_sift:block/cut_crystal",
+		"glass": "kaleidoscope_sift:block/cut_crystal",
+		"drink": "kaleidoscope_sift:block/tidal_chorus"
+	},
+	"elements": [
+		{
+			"name": "Glass",
+			"from": [5.5, 0, 5.5],
+			"to": [10.5, 1, 10.5],
+			"faces": {
+				"north": {"uv": [0, 11, 5, 12], "texture": "#glass"},
+				"east": {"uv": [0, 11, 5, 12], "texture": "#glass"},
+				"south": {"uv": [0, 11, 5, 12], "texture": "#glass"},
+				"west": {"uv": [0, 11, 5, 12], "texture": "#glass"},
+				"up": {"uv": [8, 0, 13, 5], "texture": "#glass"},
+				"down": {"uv": [8, 5, 13, 10], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Glass",
+			"from": [7.5, 1, 7.5],
+			"to": [8.5, 2, 8.5],
+			"faces": {
+				"north": {"uv": [0, 13, 1, 14], "texture": "#glass"},
+				"east": {"uv": [1, 13, 2, 14], "texture": "#glass"},
+				"south": {"uv": [0, 13, 1, 14], "texture": "#glass"},
+				"west": {"uv": [1, 13, 2, 14], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Glass",
+			"from": [5.5, 2, 5.5],
+			"to": [10.5, 3, 10.5],
+			"faces": {
+				"north": {"uv": [0, 4, 5, 5], "texture": "#drink"},
+				"east": {"uv": [0, 4, 5, 5], "texture": "#drink"},
+				"south": {"uv": [0, 4, 5, 5], "texture": "#drink"},
+				"west": {"uv": [0, 4, 5, 5], "texture": "#drink"},
+				"down": {"uv": [0, 0, 5, 5], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Glass",
+			"from": [5, 3, 5],
+			"to": [11, 4, 11],
+			"faces": {
+				"north": {"uv": [0, 3, 6, 4], "texture": "#drink"},
+				"east": {"uv": [0, 3, 6, 4], "texture": "#drink"},
+				"south": {"uv": [0, 3, 6, 4], "texture": "#drink"},
+				"west": {"uv": [0, 3, 6, 4], "texture": "#drink"},
+				"down": {"uv": [0, 0, 6, 6], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Glass",
+			"from": [4, 4, 4],
+			"to": [12, 7, 12],
+			"faces": {
+				"north": {"uv": [0, 0, 8, 3], "texture": "#drink"},
+				"east": {"uv": [8, 0, 16, 3], "texture": "#drink"},
+				"south": {"uv": [0, 0, 8, 3], "texture": "#drink"},
+				"west": {"uv": [8, 0, 16, 3], "texture": "#drink"},
+				"up": {"uv": [0, 8, 8, 16], "texture": "#drink"},
+				"down": {"uv": [0, 0, 8, 8], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Rim north",
+			"from": [4, 7, 4],
+			"to": [12, 8, 5],
+			"faces": {
+				"north": {"uv": [0, 9, 8, 10], "texture": "#glass"},
+				"east": {"uv": [7, 9, 8, 10], "texture": "#glass"},
+				"south": {"uv": [0, 10, 8, 11], "texture": "#glass"},
+				"west": {"uv": [0, 9, 1, 10], "texture": "#glass"},
+				"up": {"uv": [0, 8, 8, 9], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Rim south",
+			"from": [4, 7, 11],
+			"to": [12, 8, 12],
+			"faces": {
+				"north": {"uv": [0, 10, 8, 11], "texture": "#glass"},
+				"east": {"uv": [7, 9, 8, 10], "texture": "#glass"},
+				"south": {"uv": [0, 9, 8, 10], "texture": "#glass"},
+				"west": {"uv": [0, 9, 1, 10], "texture": "#glass"},
+				"up": {"uv": [0, 8, 8, 9], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Rim east",
+			"from": [11, 7, 5],
+			"to": [12, 8, 11],
+			"faces": {
+				"east": {"uv": [1, 9, 7, 10], "texture": "#glass"},
+				"west": {"uv": [1, 10, 7, 11], "texture": "#glass"},
+				"up": {"uv": [1, 8, 7, 9], "rotation": 90, "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Rim west",
+			"from": [4, 7, 5],
+			"to": [5, 8, 11],
+			"faces": {
+				"east": {"uv": [1, 10, 7, 11], "texture": "#glass"},
+				"west": {"uv": [1, 9, 7, 10], "texture": "#glass"},
+				"up": {"uv": [1, 8, 7, 9], "rotation": 90, "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Mint stirrer",
+			"from": [9, 6, 7.5],
+			"to": [10, 9, 8.5],
+			"rotation": {"angle": -22.5, "axis": "z", "origin": [9.5, 7, 8]},
+			"faces": {
+				"north": {"uv": [14, 12, 15, 15], "texture": "#glass"},
+				"east": {"uv": [14, 12, 15, 15], "texture": "#glass"},
+				"south": {"uv": [14, 12, 15, 15], "texture": "#glass"},
+				"west": {"uv": [14, 12, 15, 15], "texture": "#glass"},
+				"up": {"uv": [14, 12, 15, 13], "texture": "#glass"}
+			}
+		}
+	]
+}

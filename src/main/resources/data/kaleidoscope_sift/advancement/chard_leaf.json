@@ -1,0 +1,27 @@
+{
+  "parent": "kaleidoscope_sift:root",
+  "display": {
+    "icon": {
+      "id": "kaleidoscope_sift:chard_leaf_slice"
+    },
+    "title": {
+      "translate": "advancements.kaleidoscope_sift.chard_leaf.title"
+    },
+    "description": {
+      "translate": "advancements.kaleidoscope_sift.chard_leaf.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "cut": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "kaleidoscope_sift:chard_leaf_slice"
+          }
+        ]
+      }
+    }
+  }
+}

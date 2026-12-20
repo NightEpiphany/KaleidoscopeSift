@@ -1,0 +1,12 @@
+{
+  "type": "kaleidoscope_tavern:shaker",
+  "ingredients": [
+    "#kaleidoscope_tavern:cocktail_ingredient_aqua",
+    "#kaleidoscope_tavern:cocktail_ingredient_dark_red",
+    "#kaleidoscope_tavern:cocktail_ingredient_dark_blue"
+  ],
+  "result": {
+    "id": "kaleidoscope_sift:tidal_chorus",
+    "count": 1
+  }
+}

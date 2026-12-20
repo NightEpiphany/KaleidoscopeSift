@@ -1,0 +1,7 @@
+{
+  "parent": "kaleidoscope_tavern:block/brew/drink/carignan/count3",
+  "textures": {
+    "0": "kaleidoscope_sift:block/coral_rose",
+    "particle": "#0"
+  }
+}

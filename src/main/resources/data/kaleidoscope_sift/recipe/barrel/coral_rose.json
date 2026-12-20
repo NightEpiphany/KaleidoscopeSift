@@ -1,0 +1,9 @@
+{
+  "type": "kaleidoscope_tavern:barrel",
+  "carrier": "kaleidoscope_tavern:empty_bottle",
+  "fluid": "kaleidoscope_sift:blubby_juice",
+  "result": {
+    "id": "kaleidoscope_sift:coral_rose",
+    "count": 1
+  }
+}

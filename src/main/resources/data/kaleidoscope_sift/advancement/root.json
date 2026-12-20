@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "id": "kaleidoscope_sift:eight_note_feast"
+    },
+    "title": {
+      "translate": "advancements.kaleidoscope_sift.root.title"
+    },
+    "description": {
+      "translate": "advancements.kaleidoscope_sift.root.description"
+    },
+    "frame": "task",
+    "background": "minecraft:gui/advancements/backgrounds/stone",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "gather": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "the_sift:blubby_berries",
+              "the_sift:overgrown_chard",
+              "the_sift:whisperbloom",
+              "the_sift:blue_saucer_bloom",
+              "the_sift:raw_nuzzle_meat",
+              "the_sift:raw_slabber_meat",
+              "the_sift:raw_sifter_meat",
+              "the_sift:sculkflower",
+              "kaleidoscope_sift:chard_leaf",
+              "kaleidoscope_sift:chard_leaf_slice",
+              "kaleidoscope_sift:berry_sifter_bites",
+              "kaleidoscope_sift:sift_stove",
+              "kaleidoscope_sift:eight_note_feast",
+              "kaleidoscope_sift:whisper_green",
+              "kaleidoscope_sift:coral_rose",
+              "kaleidoscope_sift:watchkeepers_blue"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

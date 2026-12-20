@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "kaleidoscope_sift:block/sift_stove_top",
+    "north": "kaleidoscope_sift:block/sift_stove_front",
+    "east": "kaleidoscope_sift:block/sift_stove_side",
+    "south": "kaleidoscope_sift:block/sift_stove_side",
+    "west": "kaleidoscope_sift:block/sift_stove_side",
+    "particle": "kaleidoscope_sift:block/sift_stove_side",
+    "down": "kaleidoscope_sift:block/sift_stove_side"
+  }
+}

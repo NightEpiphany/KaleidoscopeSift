@@ -1,0 +1,21 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "ingredients": [
+    "kaleidoscope_sift:chard_leaf_slice",
+    "kaleidoscope_sift:chard_leaf_slice",
+    "kaleidoscope_sift:chard_leaf_slice",
+    "kaleidoscope_cookery:tomato",
+    "kaleidoscope_cookery:tomato",
+    "minecraft:potato",
+    "minecraft:potato"
+  ],
+  "soup_base": "minecraft:water",
+  "time": 300,
+  "carrier": "minecraft:bowl",
+  "finished_texture": "kaleidoscope_sift:stockpot/clear_broth",
+  "finished_bubble_color": 15576416,
+  "result": {
+    "id": "kaleidoscope_sift:camp_chowder",
+    "count": 3
+  }
+}

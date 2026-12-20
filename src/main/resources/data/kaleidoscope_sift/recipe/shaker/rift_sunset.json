@@ -1,0 +1,12 @@
+{
+  "type": "kaleidoscope_tavern:shaker",
+  "ingredients": [
+    "#kaleidoscope_tavern:cocktail_ingredient_dark_red",
+    "#kaleidoscope_tavern:cocktail_ingredient_gold",
+    "#kaleidoscope_tavern:cocktail_ingredient_white"
+  ],
+  "result": {
+    "id": "kaleidoscope_sift:rift_sunset",
+    "count": 1
+  }
+}

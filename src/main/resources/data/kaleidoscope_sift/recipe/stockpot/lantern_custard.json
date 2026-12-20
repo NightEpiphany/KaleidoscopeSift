@@ -1,0 +1,20 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "ingredients": [
+    "kaleidoscope_sift:saucer_petal",
+    "kaleidoscope_sift:saucer_petal",
+    "#minecraft:eggs",
+    "#minecraft:eggs",
+    "minecraft:sugar",
+    "kaleidoscope_sift:sculk_stamen"
+  ],
+  "soup_base": "kaleidoscope_cookery:milk",
+  "time": 400,
+  "carrier": "minecraft:bowl",
+  "finished_texture": "kaleidoscope_sift:stockpot/milk_broth",
+  "finished_bubble_color": 16773327,
+  "result": {
+    "id": "kaleidoscope_sift:lantern_custard",
+    "count": 2
+  }
+}

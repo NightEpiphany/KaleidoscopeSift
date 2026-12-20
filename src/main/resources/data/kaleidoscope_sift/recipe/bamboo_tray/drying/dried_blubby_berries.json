@@ -1,0 +1,10 @@
+{
+  "type": "kaleidoscope_cookery:bamboo_tray",
+  "ingredient": "the_sift:blubby_berries",
+  "subtype": "drying",
+  "duration": 1800,
+  "result": {
+    "id": "kaleidoscope_sift:dried_blubby_berries",
+    "count": 1
+  }
+}

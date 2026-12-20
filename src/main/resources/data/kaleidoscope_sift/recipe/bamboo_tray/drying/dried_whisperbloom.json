@@ -1,0 +1,10 @@
+{
+  "type": "kaleidoscope_cookery:bamboo_tray",
+  "ingredient": "the_sift:whisperbloom",
+  "subtype": "drying",
+  "duration": 1800,
+  "result": {
+    "id": "kaleidoscope_sift:dried_whisperbloom",
+    "count": 1
+  }
+}

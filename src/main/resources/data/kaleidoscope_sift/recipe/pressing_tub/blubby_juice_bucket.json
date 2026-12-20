@@ -1,0 +1,6 @@
+{
+  "type": "kaleidoscope_tavern:pressing_tub",
+  "ingredient": "the_sift:blubby_berries",
+  "fluid": "kaleidoscope_sift:blubby_juice",
+  "fluid_amount": 125
+}

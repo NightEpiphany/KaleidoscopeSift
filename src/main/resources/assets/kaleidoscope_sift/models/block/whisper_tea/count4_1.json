@@ -1,0 +1,7 @@
+{
+  "parent": "kaleidoscope_cookery:block/teacup/oolong/count4_1",
+  "textures": {
+    "3": "kaleidoscope_sift:block/whisper_tea/tea",
+    "particle": "#3"
+  }
+}

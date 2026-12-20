@@ -1,0 +1,20 @@
+{
+  "type": "kaleidoscope_cookery:stockpot",
+  "ingredients": [
+    "the_sift:raw_nuzzle_meat",
+    "the_sift:raw_nuzzle_meat",
+    "minecraft:potato",
+    "minecraft:potato",
+    "kaleidoscope_sift:chard_leaf_slice",
+    "kaleidoscope_sift:saucer_petal"
+  ],
+  "soup_base": "kaleidoscope_cookery:milk",
+  "time": 360,
+  "carrier": "minecraft:bowl",
+  "finished_texture": "kaleidoscope_sift:stockpot/milk_broth",
+  "finished_bubble_color": 16773327,
+  "result": {
+    "id": "kaleidoscope_sift:snowcap_nuzzle_pot",
+    "count": 2
+  }
+}

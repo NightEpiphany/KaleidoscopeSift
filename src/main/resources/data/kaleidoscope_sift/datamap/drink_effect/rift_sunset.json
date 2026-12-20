@@ -1,0 +1,13 @@
+{
+  "item": "kaleidoscope_sift:rift_sunset",
+  "effects": [
+    [
+      {
+        "effect": "minecraft:slow_falling",
+        "duration": 60,
+        "amplifier": 0,
+        "probability": 1.0
+      }
+    ]
+  ]
+}

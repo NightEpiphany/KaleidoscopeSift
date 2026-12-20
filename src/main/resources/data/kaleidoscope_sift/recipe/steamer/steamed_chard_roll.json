@@ -1,0 +1,8 @@
+{
+  "type": "kaleidoscope_cookery:steamer",
+  "ingredient": "kaleidoscope_sift:raw_chard_roll",
+  "result": {
+    "id": "kaleidoscope_sift:steamed_chard_roll",
+    "count": 1
+  }
+}

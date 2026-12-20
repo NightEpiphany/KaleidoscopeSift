@@ -1,0 +1,9 @@
+{
+  "type": "kaleidoscope_cookery:rice_bowl",
+  "ingredient": "kaleidoscope_sift:sweet_and_sour_slabber",
+  "category": "misc",
+  "result": {
+    "id": "kaleidoscope_sift:blubby_rice_bowl",
+    "count": 1
+  }
+}

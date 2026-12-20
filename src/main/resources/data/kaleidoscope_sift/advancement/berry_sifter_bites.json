@@ -1,0 +1,25 @@
+{
+  "parent": "kaleidoscope_sift:root",
+  "display": {
+    "icon": {
+      "id": "kaleidoscope_sift:berry_sifter_bites"
+    },
+    "title": {
+      "translate": "advancements.kaleidoscope_sift.berry_sifter_bites.title"
+    },
+    "description": {
+      "translate": "advancements.kaleidoscope_sift.berry_sifter_bites.description"
+    },
+    "frame": "task"
+  },
+  "criteria": {
+    "eat": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "kaleidoscope_sift:berry_sifter_bites"
+        }
+      }
+    }
+  }
+}

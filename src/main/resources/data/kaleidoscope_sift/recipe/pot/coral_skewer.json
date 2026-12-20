@@ -1,0 +1,14 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "ingredients": [
+    "the_sift:raw_slabber_meat",
+    "the_sift:blubby_berries"
+  ],
+  "carrier": "minecraft:stick",
+  "stir_fry_count": 3,
+  "time": 220,
+  "result": {
+    "id": "kaleidoscope_sift:coral_skewer",
+    "count": 1
+  }
+}

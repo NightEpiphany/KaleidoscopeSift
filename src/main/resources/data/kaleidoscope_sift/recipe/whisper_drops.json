@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "kaleidoscope_sift:whisper_floret",
+    "kaleidoscope_sift:whisper_floret",
+    "minecraft:sugar",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "id": "kaleidoscope_sift:whisper_drops",
+    "count": 2
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "kaleidoscope_cookery:chopping_board",
+  "ingredient": "the_sift:sculkflower",
+  "cut_count": 4,
+  "model_id": "kaleidoscope_sift:sculk_stamen",
+  "result": {
+    "id": "kaleidoscope_sift:sculk_stamen",
+    "count": 4
+  }
+}

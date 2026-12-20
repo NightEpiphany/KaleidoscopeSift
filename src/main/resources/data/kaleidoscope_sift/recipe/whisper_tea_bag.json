@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "L": "kaleidoscope_cookery:dried_tea_leaves",
+    "F": "kaleidoscope_sift:dried_whisperbloom"
+  },
+  "pattern": [
+    "LLL",
+    "LFL",
+    "LLL"
+  ],
+  "result": {
+    "id": "kaleidoscope_sift:whisper_tea_bag",
+    "count": 1
+  }
+}
