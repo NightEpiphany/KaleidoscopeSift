@@ -1,5 +1,6 @@
+
 # Kaleidoscope Sift
-![ICON](img/icon.png)
+
 > Three tides, eight notes. Cook with ingredients from the Sift, brew local wines, and share a feast that plays a tune one bite at a time.
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-26.3-brightgreen)
@@ -7,6 +8,7 @@
 [![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
 ## Introduction
+<img src="img/icon.png" width="128" alt="desc">
 
 Kaleidoscope Sift is a Fabric mod for **Kaleidoscope Cookery** and **Kaleidoscope Tavern**. Bring home a handful of Blubby Berries from **Mielon's The Sift**. Stir-fry them with Slabber meat for Sweet and Sour Slabber, or press the berries and ferment the juice into Coral Rosé.
 
