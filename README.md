@@ -1,5 +1,5 @@
 # Kaleidoscope Sift
-
+![ICON](img/icon.png)
 > Three tides, eight notes. Cook with ingredients from the Sift, brew local wines, and share a feast that plays a tune one bite at a time.
 
 ![Minecraft](https://img.shields.io/badge/Minecraft-26.3-brightgreen)
