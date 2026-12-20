@@ -15,7 +15,11 @@
 			"com.moigferdsrte.kaleidoscopesift.KaleidoscopeSift"
 		],
 		"client": [
-			"com.moigferdsrte.kaleidoscopesift.KaleidoscopeSiftClient"
+			"com.moigferdsrte.kaleidoscopesift.KaleidoscopeSiftClient",
+			"com.moigferdsrte.kaleidoscopesift.init.KSBlock::registerPlateData"
+		],
+		"server": [
+			"com.moigferdsrte.kaleidoscopesift.init.KSBlock::registerPlateData"
 		],
 		"jei_mod_plugin": [
 			"com.moigferdsrte.kaleidoscopesift.compat.jei.ModJeiPlugin"

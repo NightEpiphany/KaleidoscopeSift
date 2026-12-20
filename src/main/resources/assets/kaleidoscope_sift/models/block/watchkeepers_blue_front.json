@@ -1,70 +1,63 @@
 {
-  "ambientocclusion": false,
-  "textures": {
-    "glass": "kaleidoscope_sift:block/watchkeepers_blue",
-    "particle": "#glass"
-  },
-  "elements": [
-    {
-      "name": "Body",
-      "from": [6.0, 0, 2.0],
-      "to": [10.0, 9, 6.0],
-      "faces": {
-        "north": {"uv": [0, 0, 4, 9], "texture": "#glass"},
-        "east": {"uv": [4, 0, 8, 9], "texture": "#glass"},
-        "south": {"uv": [0, 0, 4, 9], "texture": "#glass"},
-        "west": {"uv": [4, 0, 8, 9], "texture": "#glass"},
-        "down": {"uv": [6, 10, 10, 14], "texture": "#glass"},
-        "up": {"uv": [0, 10, 4, 14], "texture": "#glass"}
-      }
-    },
-    {
-      "name": "Shoulder",
-      "from": [6.5, 9, 2.5],
-      "to": [9.5, 10, 5.5],
-      "faces": {
-        "north": {"uv": [0, 9, 3, 10], "texture": "#glass"},
-        "east": {"uv": [0, 9, 3, 10], "texture": "#glass"},
-        "south": {"uv": [0, 9, 3, 10], "texture": "#glass"},
-        "west": {"uv": [0, 9, 3, 10], "texture": "#glass"},
-        "up": {"uv": [0, 10, 3, 13], "texture": "#glass"}
-      }
-    },
-    {
-      "name": "Neck",
-      "from": [7.0, 10, 3.0],
-      "to": [9.0, 14, 5.0],
-      "faces": {
-        "north": {"uv": [12, 4, 14, 8], "texture": "#glass"},
-        "east": {"uv": [12, 4, 14, 8], "texture": "#glass"},
-        "south": {"uv": [12, 4, 14, 8], "texture": "#glass"},
-        "west": {"uv": [12, 4, 14, 8], "texture": "#glass"}
-      }
-    },
-    {
-      "name": "Lip",
-      "from": [6.5, 14, 2.5],
-      "to": [9.5, 15, 5.5],
-      "faces": {
-        "north": {"uv": [12, 2, 15, 3], "texture": "#glass"},
-        "east": {"uv": [12, 2, 15, 3], "texture": "#glass"},
-        "south": {"uv": [12, 2, 15, 3], "texture": "#glass"},
-        "west": {"uv": [12, 2, 15, 3], "texture": "#glass"},
-        "down": {"uv": [12, 13, 15, 16], "texture": "#glass"},
-        "up": {"uv": [12, 10, 15, 13], "texture": "#glass"}
-      }
-    },
-    {
-      "name": "Cork",
-      "from": [7.0, 15, 3.0],
-      "to": [9.0, 16, 5.0],
-      "faces": {
-        "north": {"uv": [12, 3, 14, 4], "texture": "#glass"},
-        "east": {"uv": [12, 3, 14, 4], "texture": "#glass"},
-        "south": {"uv": [12, 3, 14, 4], "texture": "#glass"},
-        "west": {"uv": [12, 3, 14, 4], "texture": "#glass"},
-        "up": {"uv": [12, 0, 14, 2], "texture": "#glass"}
-      }
-    }
-  ]
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"particle": "kaleidoscope_sift:block/watchkeepers_blue",
+		"glass": "kaleidoscope_sift:block/watchkeepers_blue"
+	},
+	"elements": [
+		{
+			"name": "Body",
+			"from": [6, 0, 2],
+			"to": [10, 9, 6],
+			"faces": {
+				"north": {"uv": [0, 0, 4, 9], "texture": "#glass"},
+				"east": {"uv": [4, 0, 8, 9], "texture": "#glass"},
+				"south": {"uv": [0, 0, 4, 9], "texture": "#glass"},
+				"west": {"uv": [4, 0, 8, 9], "texture": "#glass"},
+				"up": {"uv": [0, 10, 4, 14], "texture": "#glass"},
+				"down": {"uv": [6, 10, 10, 14], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Neck",
+			"from": [7, 9, 3],
+			"to": [9, 13, 5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -1, 0]},
+			"faces": {
+				"north": {"uv": [12, 4, 14, 8], "texture": "#glass"},
+				"east": {"uv": [12, 4, 14, 8], "texture": "#glass"},
+				"south": {"uv": [12, 4, 14, 8], "texture": "#glass"},
+				"west": {"uv": [12, 4, 14, 8], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Lip",
+			"from": [6.5, 13, 2.5],
+			"to": [9.5, 14, 5.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -1, 0]},
+			"faces": {
+				"north": {"uv": [12, 2, 15, 3], "texture": "#glass"},
+				"east": {"uv": [12, 2, 15, 3], "texture": "#glass"},
+				"south": {"uv": [12, 2, 15, 3], "texture": "#glass"},
+				"west": {"uv": [12, 2, 15, 3], "texture": "#glass"},
+				"up": {"uv": [12, 10, 15, 13], "texture": "#glass"},
+				"down": {"uv": [12, 13, 15, 16], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Cork",
+			"from": [7, 14, 3],
+			"to": [9, 15, 5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -1, 0]},
+			"faces": {
+				"north": {"uv": [12, 3, 14, 4], "texture": "#glass"},
+				"east": {"uv": [12, 3, 14, 4], "texture": "#glass"},
+				"south": {"uv": [12, 3, 14, 4], "texture": "#glass"},
+				"west": {"uv": [12, 3, 14, 4], "texture": "#glass"},
+				"up": {"uv": [12, 0, 14, 2], "texture": "#glass"}
+			}
+		}
+	]
 }

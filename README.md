@@ -16,7 +16,7 @@ Kaleidoscope Sift is a Fabric mod for **Kaleidoscope Cookery** and **Kaleidoscop
 
 ## Features
 
-*   🍲 **17 dishes** — Steam Sifter Rolls, simmer Snowcap Nuzzle Stew, or save room for Coral Berry Shortcake.
+*   🍲 **20 dishes** — Share Rift Snow Steak, lay out a two-block Chard-Wrapped Slabber Platter, or serve Saucer Berry Pancakes one layer at a time.
 *   🍷 **Three wines and two cocktails** — Shake Whisper Green, Coral Rosé, and Watchkeeper’s Blue together for a Tidal Chorus. Mix Coral Rosé with Vodka and Sunset Glow for a Rift Sunset.
 *   🎵 **Eight-Note Feast** — Pack three dishes into a Twin Willow Caddy and share eight servings with friends. Each bite plays the next note.
 *   🍵 **Tide Sense** — Sip Whisperbloom Tea to hear a chime 30 seconds before the tide turns.

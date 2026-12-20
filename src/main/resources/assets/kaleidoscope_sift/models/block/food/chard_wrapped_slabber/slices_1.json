@@ -1,0 +1,37 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "food": "kaleidoscope_sift:block/chard_wrapped_slabber",
+    "particle": "kaleidoscope_cookery:block/plate"
+  },
+  "elements": [
+    {
+      "name": "seared_slice",
+      "from": [12, 2, 4],
+      "to": [17, 3, 12],
+      "rotation": {"angle": 30, "axis": "z", "origin": [12, 2, 8]},
+      "faces": {
+        "north": {"uv": [7.5, 13, 10, 13.5], "texture": "#food"},
+        "east": {"uv": [7.5, 14.5, 11.5, 15], "texture": "#food"},
+        "south": {"uv": [10, 13, 12.5, 13.5], "texture": "#food"},
+        "west": {"uv": [11.5, 14.5, 15.5, 15], "texture": "#food"},
+        "up": {"uv": [0, 12, 2.5, 16], "texture": "#food", "rotation": 180},
+        "down": {"uv": [0, 12, 2.5, 16], "texture": "#food"}
+      }
+    },
+    {
+      "name": "seared_slice",
+      "from": [10, 2, 5],
+      "to": [15, 3, 13],
+      "rotation": {"angle": 30, "axis": "z", "origin": [10, 2, 9]},
+      "faces": {
+        "north": {"uv": [7.5, 13.5, 10, 14], "texture": "#food"},
+        "east": {"uv": [7.5, 14.5, 11.5, 15], "texture": "#food"},
+        "south": {"uv": [10, 13.5, 12.5, 14], "texture": "#food"},
+        "west": {"uv": [11.5, 14.5, 15.5, 15], "texture": "#food"},
+        "up": {"uv": [2.5, 12, 5, 16], "texture": "#food", "rotation": 180},
+        "down": {"uv": [2.5, 12, 5, 16], "texture": "#food"}
+      }
+    }
+  ]
+}

@@ -1,131 +1,115 @@
 {
-  "ambientocclusion": false,
-  "textures": {
-    "glass": "kaleidoscope_sift:block/whisper_green",
-    "particle": "#glass"
-  },
-  "elements": [
-    {
-      "name": "Body",
-      "from": [1.5, 0, 5.5],
-      "to": [6.5, 9, 10.5],
-      "faces": {
-        "north": {"uv": [0, 0, 5, 9], "texture": "#glass"},
-        "east": {"uv": [5, 0, 10, 9], "texture": "#glass"},
-        "south": {"uv": [0, 0, 5, 9], "texture": "#glass"},
-        "west": {"uv": [5, 0, 10, 9], "texture": "#glass"},
-        "down": {"uv": [6, 10, 11, 15], "texture": "#glass"},
-        "up": {"uv": [0, 10, 5, 15], "texture": "#glass"}
-      }
-    },
-    {
-      "name": "Shoulder",
-      "from": [2.0, 9, 6.0],
-      "to": [6.0, 10, 10.0],
-      "faces": {
-        "north": {"uv": [0, 9, 4, 10], "texture": "#glass"},
-        "east": {"uv": [0, 9, 4, 10], "texture": "#glass"},
-        "south": {"uv": [0, 9, 4, 10], "texture": "#glass"},
-        "west": {"uv": [0, 9, 4, 10], "texture": "#glass"},
-        "up": {"uv": [0, 10, 4, 14], "texture": "#glass"}
-      }
-    },
-    {
-      "name": "Neck",
-      "from": [3.0, 10, 7.0],
-      "to": [5.0, 13, 9.0],
-      "faces": {
-        "north": {"uv": [12, 4, 14, 7], "texture": "#glass"},
-        "east": {"uv": [12, 4, 14, 7], "texture": "#glass"},
-        "south": {"uv": [12, 4, 14, 7], "texture": "#glass"},
-        "west": {"uv": [12, 4, 14, 7], "texture": "#glass"}
-      }
-    },
-    {
-      "name": "Lip",
-      "from": [2.5, 13, 6.5],
-      "to": [5.5, 14, 9.5],
-      "faces": {
-        "north": {"uv": [12, 2, 15, 3], "texture": "#glass"},
-        "east": {"uv": [12, 2, 15, 3], "texture": "#glass"},
-        "south": {"uv": [12, 2, 15, 3], "texture": "#glass"},
-        "west": {"uv": [12, 2, 15, 3], "texture": "#glass"},
-        "down": {"uv": [12, 13, 15, 16], "texture": "#glass"},
-        "up": {"uv": [12, 10, 15, 13], "texture": "#glass"}
-      }
-    },
-    {
-      "name": "Cork",
-      "from": [3.0, 14, 7.0],
-      "to": [5.0, 15, 9.0],
-      "faces": {
-        "north": {"uv": [12, 3, 14, 4], "texture": "#glass"},
-        "east": {"uv": [12, 3, 14, 4], "texture": "#glass"},
-        "south": {"uv": [12, 3, 14, 4], "texture": "#glass"},
-        "west": {"uv": [12, 3, 14, 4], "texture": "#glass"},
-        "up": {"uv": [12, 0, 14, 2], "texture": "#glass"}
-      }
-    },
-    {
-      "name": "Body",
-      "from": [9.5, 0, 5.5],
-      "to": [14.5, 9, 10.5],
-      "faces": {
-        "north": {"uv": [0, 0, 5, 9], "texture": "#glass"},
-        "east": {"uv": [5, 0, 10, 9], "texture": "#glass"},
-        "south": {"uv": [0, 0, 5, 9], "texture": "#glass"},
-        "west": {"uv": [5, 0, 10, 9], "texture": "#glass"},
-        "down": {"uv": [6, 10, 11, 15], "texture": "#glass"},
-        "up": {"uv": [0, 10, 5, 15], "texture": "#glass"}
-      }
-    },
-    {
-      "name": "Shoulder",
-      "from": [10.0, 9, 6.0],
-      "to": [14.0, 10, 10.0],
-      "faces": {
-        "north": {"uv": [0, 9, 4, 10], "texture": "#glass"},
-        "east": {"uv": [0, 9, 4, 10], "texture": "#glass"},
-        "south": {"uv": [0, 9, 4, 10], "texture": "#glass"},
-        "west": {"uv": [0, 9, 4, 10], "texture": "#glass"},
-        "up": {"uv": [0, 10, 4, 14], "texture": "#glass"}
-      }
-    },
-    {
-      "name": "Neck",
-      "from": [11.0, 10, 7.0],
-      "to": [13.0, 13, 9.0],
-      "faces": {
-        "north": {"uv": [12, 4, 14, 7], "texture": "#glass"},
-        "east": {"uv": [12, 4, 14, 7], "texture": "#glass"},
-        "south": {"uv": [12, 4, 14, 7], "texture": "#glass"},
-        "west": {"uv": [12, 4, 14, 7], "texture": "#glass"}
-      }
-    },
-    {
-      "name": "Lip",
-      "from": [10.5, 13, 6.5],
-      "to": [13.5, 14, 9.5],
-      "faces": {
-        "north": {"uv": [12, 2, 15, 3], "texture": "#glass"},
-        "east": {"uv": [12, 2, 15, 3], "texture": "#glass"},
-        "south": {"uv": [12, 2, 15, 3], "texture": "#glass"},
-        "west": {"uv": [12, 2, 15, 3], "texture": "#glass"},
-        "down": {"uv": [12, 13, 15, 16], "texture": "#glass"},
-        "up": {"uv": [12, 10, 15, 13], "texture": "#glass"}
-      }
-    },
-    {
-      "name": "Cork",
-      "from": [11.0, 14, 7.0],
-      "to": [13.0, 15, 9.0],
-      "faces": {
-        "north": {"uv": [12, 3, 14, 4], "texture": "#glass"},
-        "east": {"uv": [12, 3, 14, 4], "texture": "#glass"},
-        "south": {"uv": [12, 3, 14, 4], "texture": "#glass"},
-        "west": {"uv": [12, 3, 14, 4], "texture": "#glass"},
-        "up": {"uv": [12, 0, 14, 2], "texture": "#glass"}
-      }
-    }
-  ]
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"textures": {
+		"particle": "kaleidoscope_sift:block/whisper_green",
+		"glass": "kaleidoscope_sift:block/whisper_green"
+	},
+	"elements": [
+		{
+			"name": "Body",
+			"from": [1.5, 0, 5.5],
+			"to": [6.5, 9, 10.5],
+			"faces": {
+				"north": {"uv": [0, 0, 5, 9], "texture": "#glass"},
+				"east": {"uv": [5, 0, 10, 9], "texture": "#glass"},
+				"south": {"uv": [0, 0, 5, 9], "texture": "#glass"},
+				"west": {"uv": [5, 0, 10, 9], "texture": "#glass"},
+				"up": {"uv": [0, 10, 5, 15], "texture": "#glass"},
+				"down": {"uv": [6, 10, 11, 15], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Neck",
+			"from": [3, 9, 7],
+			"to": [5, 12, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -1, 0]},
+			"faces": {
+				"north": {"uv": [12, 4, 14, 7], "texture": "#glass"},
+				"east": {"uv": [12, 4, 14, 7], "texture": "#glass"},
+				"south": {"uv": [12, 4, 14, 7], "texture": "#glass"},
+				"west": {"uv": [12, 4, 14, 7], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Lip",
+			"from": [2.5, 12, 6.5],
+			"to": [5.5, 13, 9.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -1, 0]},
+			"faces": {
+				"north": {"uv": [12, 2, 15, 3], "texture": "#glass"},
+				"east": {"uv": [12, 2, 15, 3], "texture": "#glass"},
+				"south": {"uv": [12, 2, 15, 3], "texture": "#glass"},
+				"west": {"uv": [12, 2, 15, 3], "texture": "#glass"},
+				"up": {"uv": [12, 10, 15, 13], "texture": "#glass"},
+				"down": {"uv": [12, 13, 15, 16], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Cork",
+			"from": [3, 13, 7],
+			"to": [5, 14, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -1, 0]},
+			"faces": {
+				"north": {"uv": [12, 3, 14, 4], "texture": "#glass"},
+				"east": {"uv": [12, 3, 14, 4], "texture": "#glass"},
+				"south": {"uv": [12, 3, 14, 4], "texture": "#glass"},
+				"west": {"uv": [12, 3, 14, 4], "texture": "#glass"},
+				"up": {"uv": [12, 0, 14, 2], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Body",
+			"from": [9.5, 0, 5.5],
+			"to": [14.5, 9, 10.5],
+			"faces": {
+				"north": {"uv": [0, 0, 5, 9], "texture": "#glass"},
+				"east": {"uv": [5, 0, 10, 9], "texture": "#glass"},
+				"south": {"uv": [0, 0, 5, 9], "texture": "#glass"},
+				"west": {"uv": [5, 0, 10, 9], "texture": "#glass"},
+				"up": {"uv": [0, 10, 5, 15], "texture": "#glass"},
+				"down": {"uv": [6, 10, 11, 15], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Neck",
+			"from": [11, 9, 7],
+			"to": [13, 12, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -1, 0]},
+			"faces": {
+				"north": {"uv": [12, 4, 14, 7], "texture": "#glass"},
+				"east": {"uv": [12, 4, 14, 7], "texture": "#glass"},
+				"south": {"uv": [12, 4, 14, 7], "texture": "#glass"},
+				"west": {"uv": [12, 4, 14, 7], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Lip",
+			"from": [10.5, 12, 6.5],
+			"to": [13.5, 13, 9.5],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -1, 0]},
+			"faces": {
+				"north": {"uv": [12, 2, 15, 3], "texture": "#glass"},
+				"east": {"uv": [12, 2, 15, 3], "texture": "#glass"},
+				"south": {"uv": [12, 2, 15, 3], "texture": "#glass"},
+				"west": {"uv": [12, 2, 15, 3], "texture": "#glass"},
+				"up": {"uv": [12, 10, 15, 13], "texture": "#glass"},
+				"down": {"uv": [12, 13, 15, 16], "texture": "#glass"}
+			}
+		},
+		{
+			"name": "Cork",
+			"from": [11, 13, 7],
+			"to": [13, 14, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, -1, 0]},
+			"faces": {
+				"north": {"uv": [12, 3, 14, 4], "texture": "#glass"},
+				"east": {"uv": [12, 3, 14, 4], "texture": "#glass"},
+				"south": {"uv": [12, 3, 14, 4], "texture": "#glass"},
+				"west": {"uv": [12, 3, 14, 4], "texture": "#glass"},
+				"up": {"uv": [12, 0, 14, 2], "texture": "#glass"}
+			}
+		}
+	]
 }

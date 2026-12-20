@@ -1,74 +1,84 @@
 {
-  "parent": "minecraft:block/block",
-  "textures": {
-    "particle": "kaleidoscope_sift:block/feast_sides",
-    "food": "kaleidoscope_sift:block/feast_food",
-    "sides": "kaleidoscope_sift:block/feast_sides",
-    "tray": "kaleidoscope_sift:block/feast_tray"
-  },
-  "elements": [
-    {
-      "from": [1, 0, 2], "to": [15, 1, 14],
-      "faces": {
-        "up": {"texture": "#tray", "uv": [0, 0, 14, 12]},
-        "down": {"texture": "#sides", "uv": [0, 0, 14, 12]},
-        "north": {"texture": "#tray", "uv": [0, 15, 14, 16]},
-        "south": {"texture": "#sides", "uv": [0, 15, 14, 16]},
-        "east": {"texture": "#sides", "uv": [1, 15, 13, 16]},
-        "west": {"texture": "#sides", "uv": [1, 15, 13, 16]}
-      }
-    },
-    {
-      "from": [1, 1, 2], "to": [15, 4, 3],
-      "faces": {
-        "up": {"texture": "#tray", "uv": [0, 0, 14, 1]},
-        "north": {"texture": "#tray", "uv": [0, 12, 14, 15]},
-        "south": {"texture": "#food", "uv": [0, 0, 14, 3]},
-        "east": {"texture": "#sides", "uv": [0, 12, 1, 15]},
-        "west": {"texture": "#sides", "uv": [13, 12, 14, 15]}
-      }
-    },
-    {
-      "from": [1, 1, 13], "to": [15, 4, 14],
-      "faces": {
-        "up": {"texture": "#tray", "uv": [0, 11, 14, 12]},
-        "north": {"texture": "#food", "uv": [0, 0, 14, 3]},
-        "south": {"texture": "#sides", "uv": [0, 12, 14, 15]},
-        "east": {"texture": "#sides", "uv": [13, 12, 14, 15]},
-        "west": {"texture": "#sides", "uv": [0, 12, 1, 15]}
-      }
-    },
-    {
-      "from": [1, 1, 3], "to": [2, 4, 13],
-      "faces": {
-        "up": {"texture": "#tray", "uv": [0, 1, 1, 11]},
-        "east": {"texture": "#food", "uv": [2, 0, 12, 3]},
-        "west": {"texture": "#sides", "uv": [2, 12, 12, 15]}
-      }
-    },
-    {
-      "from": [14, 1, 3], "to": [15, 4, 13],
-      "faces": {
-        "up": {"texture": "#tray", "uv": [13, 1, 14, 11]},
-        "east": {"texture": "#sides", "uv": [2, 12, 12, 15]},
-        "west": {"texture": "#food", "uv": [2, 0, 12, 3]}
-      }
-    },
-    {
-      "from": [6, 1, 3], "to": [7, 3, 13],
-      "faces": {
-        "up": {"texture": "#tray", "uv": [14, 0, 15, 10]},
-        "east": {"texture": "#food", "uv": [2, 0, 12, 2]},
-        "west": {"texture": "#food", "uv": [2, 0, 12, 2]}
-      }
-    },
-    {
-      "from": [10, 1, 3], "to": [11, 3, 13],
-      "faces": {
-        "up": {"texture": "#tray", "uv": [15, 0, 16, 10]},
-        "east": {"texture": "#food", "uv": [2, 0, 12, 2]},
-        "west": {"texture": "#food", "uv": [2, 0, 12, 2]}
-      }
-    }
-  ]
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:block/block",
+	"textures": {
+		"food": "kaleidoscope_sift:block/feast_food",
+		"particle": "kaleidoscope_sift:block/feast_sides",
+		"sides": "kaleidoscope_sift:block/feast_sides",
+		"tray": "kaleidoscope_sift:block/feast_tray"
+	},
+	"elements": [
+		{
+			"from": [1, 0, 2],
+			"to": [15, 1, 14],
+			"faces": {
+				"north": {"uv": [0, 15, 14, 16], "texture": "#tray"},
+				"east": {"uv": [15, 4, 16, 16], "rotation": 90, "texture": "#sides"},
+				"south": {"uv": [0, 15, 14, 16], "texture": "#sides"},
+				"west": {"uv": [15, 4, 16, 16], "rotation": 90, "texture": "#sides"},
+				"up": {"uv": [0, 0, 14, 12], "texture": "#tray"},
+				"down": {"uv": [0, 0, 14, 12], "texture": "#sides"}
+			}
+		},
+		{
+			"from": [1, 1, 2],
+			"to": [15, 4, 3],
+			"faces": {
+				"north": {"uv": [0, 12, 14, 15], "texture": "#tray"},
+				"east": {"uv": [0, 12, 1, 15], "texture": "#sides"},
+				"south": {"uv": [0, 0, 14, 3], "texture": "#food"},
+				"west": {"uv": [13, 12, 14, 15], "texture": "#sides"},
+				"up": {"uv": [0, 0, 14, 1], "texture": "#tray"}
+			}
+		},
+		{
+			"from": [1, 1, 13],
+			"to": [15, 4, 14],
+			"faces": {
+				"north": {"uv": [0, 0, 14, 3], "texture": "#food"},
+				"east": {"uv": [13, 12, 14, 15], "texture": "#sides"},
+				"south": {"uv": [0, 12, 14, 15], "texture": "#sides"},
+				"west": {"uv": [0, 12, 1, 15], "texture": "#sides"},
+				"up": {"uv": [0, 1, 14, 0], "texture": "#tray"}
+			}
+		},
+		{
+			"from": [1, 1, 3],
+			"to": [2, 4, 13],
+			"faces": {
+				"east": {"uv": [2, 0, 12, 3], "texture": "#food"},
+				"west": {"uv": [2, 12, 12, 15], "texture": "#sides"},
+				"up": {"uv": [0, 1, 1, 11], "texture": "#tray"}
+			}
+		},
+		{
+			"from": [14, 1, 3],
+			"to": [15, 4, 13],
+			"faces": {
+				"east": {"uv": [2, 12, 12, 15], "texture": "#sides"},
+				"west": {"uv": [2, 0, 12, 3], "texture": "#food"},
+				"up": {"uv": [13, 1, 14, 11], "texture": "#tray"}
+			}
+		},
+		{
+			"from": [6, 1, 3],
+			"to": [7, 3, 13],
+			"faces": {
+				"east": {"uv": [2, 0, 12, 2], "texture": "#food"},
+				"west": {"uv": [2, 0, 12, 2], "texture": "#food"},
+				"up": {"uv": [13, 1, 14, 11], "texture": "#tray"}
+			}
+		},
+		{
+			"from": [10, 1, 3],
+			"to": [11, 3, 13],
+			"faces": {
+				"east": {"uv": [2, 0, 12, 2], "texture": "#food"},
+				"west": {"uv": [2, 0, 12, 2], "texture": "#food"},
+				"up": {"uv": [13, 1, 14, 11], "texture": "#tray"}
+			}
+		}
+	],
+	"display": {}
 }

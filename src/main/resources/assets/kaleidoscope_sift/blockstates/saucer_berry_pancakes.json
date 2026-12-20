@@ -1,0 +1,17 @@
+{
+  "multipart": [
+    {"apply": {"model": "kaleidoscope_sift:block/food/saucer_berry_pancakes/plate"}},
+    {"when": {"facing": "north", "bites": "0|1|2"}, "apply": {"model": "kaleidoscope_sift:block/food/saucer_berry_pancakes/pancake_1"}},
+    {"when": {"facing": "east", "bites": "0|1|2"}, "apply": {"model": "kaleidoscope_sift:block/food/saucer_berry_pancakes/pancake_1", "y": 90}},
+    {"when": {"facing": "south", "bites": "0|1|2"}, "apply": {"model": "kaleidoscope_sift:block/food/saucer_berry_pancakes/pancake_1", "y": 180}},
+    {"when": {"facing": "west", "bites": "0|1|2"}, "apply": {"model": "kaleidoscope_sift:block/food/saucer_berry_pancakes/pancake_1", "y": 270}},
+    {"when": {"facing": "north", "bites": "0|1"}, "apply": {"model": "kaleidoscope_sift:block/food/saucer_berry_pancakes/pancake_2"}},
+    {"when": {"facing": "east", "bites": "0|1"}, "apply": {"model": "kaleidoscope_sift:block/food/saucer_berry_pancakes/pancake_2", "y": 90}},
+    {"when": {"facing": "south", "bites": "0|1"}, "apply": {"model": "kaleidoscope_sift:block/food/saucer_berry_pancakes/pancake_2", "y": 180}},
+    {"when": {"facing": "west", "bites": "0|1"}, "apply": {"model": "kaleidoscope_sift:block/food/saucer_berry_pancakes/pancake_2", "y": 270}},
+    {"when": {"facing": "north", "bites": "0"}, "apply": {"model": "kaleidoscope_sift:block/food/saucer_berry_pancakes/pancake_3"}},
+    {"when": {"facing": "east", "bites": "0"}, "apply": {"model": "kaleidoscope_sift:block/food/saucer_berry_pancakes/pancake_3", "y": 90}},
+    {"when": {"facing": "south", "bites": "0"}, "apply": {"model": "kaleidoscope_sift:block/food/saucer_berry_pancakes/pancake_3", "y": 180}},
+    {"when": {"facing": "west", "bites": "0"}, "apply": {"model": "kaleidoscope_sift:block/food/saucer_berry_pancakes/pancake_3", "y": 270}}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "kaleidoscope_cookery:flex_pot",
+  "ingredients": [
+    "the_sift:cooked_slabber_meat",
+    "the_sift:ichor_snowball",
+    "the_sift:blubby_berries"
+  ],
+  "carrier": "minecraft:bowl",
+  "stir_fry_count": 4,
+  "time": 300,
+  "result": {
+    "id": "kaleidoscope_sift:rift_snow_steak",
+    "count": 1
+  }
+}

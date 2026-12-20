@@ -1,0 +1,21 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "food": "kaleidoscope_sift:block/chard_wrapped_slabber",
+    "particle": "kaleidoscope_cookery:block/plate"
+  },
+  "elements": [
+    {
+      "name": "wooden_board",
+      "from": [1, 0, 1],
+      "to": [16, 2, 15],
+      "faces": {
+        "north": {"uv": [8, 7, 15.5, 8], "texture": "#food"},
+        "south": {"uv": [0.5, 7, 8, 8], "texture": "#food"},
+        "west": {"uv": [8.5, 7, 15.5, 8], "texture": "#food"},
+        "up": {"uv": [8, 0, 15.5, 7], "texture": "#food", "rotation": 180},
+        "down": {"uv": [0.5, 0, 8, 7], "texture": "#food", "cullface": "down"}
+      }
+    }
+  ]
+}

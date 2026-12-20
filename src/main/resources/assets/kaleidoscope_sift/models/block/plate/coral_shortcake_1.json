@@ -1,0 +1,21 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "food": "kaleidoscope_sift:block/plate/coral_shortcake",
+    "particle": "kaleidoscope_cookery:block/porcelain_plate"
+  },
+  "elements": [
+    {
+      "name": "coral_shortcake",
+      "from": [9, 2, 4],
+      "to": [13, 5, 12],
+      "faces": {
+        "north": {"uv": [8, 0, 12, 3], "texture": "#food"},
+        "east": {"uv": [0, 4, 8, 7], "texture": "#food"},
+        "south": {"uv": [12, 0, 16, 3], "texture": "#food"},
+        "west": {"uv": [8, 4, 16, 7], "texture": "#food"},
+        "up": {"uv": [0, 0, 8, 4], "texture": "#food", "rotation": 90}
+      }
+    }
+  ]
+}

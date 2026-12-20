@@ -1,0 +1,34 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "kaleidoscope_sift:saucer_berry_pancakes",
+              "condition": {
+                "type": "minecraft:match_block",
+                "blocks": "kaleidoscope_sift:saucer_berry_pancakes",
+                "state": {
+                  "bites": "0"
+                }
+              }
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:bowl"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "random_sequence": "kaleidoscope_sift:blocks/saucer_berry_pancakes"
+}

@@ -1,0 +1,80 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "plate": "kaleidoscope_cookery:block/plate",
+    "particle": "#plate",
+    "food": "kaleidoscope_sift:block/rift_snow_steak"
+  },
+  "elements": [
+    {
+      "name": "plate",
+      "from": [1, 0, 1],
+      "to": [15, 2, 15],
+      "faces": {
+        "north": {"uv": [1, 2, 15, 0], "texture": "#plate"},
+        "east": {"uv": [1, 2, 15, 0], "texture": "#plate"},
+        "south": {"uv": [1, 2, 15, 0], "texture": "#plate"},
+        "west": {"uv": [1, 2, 15, 0], "texture": "#plate"},
+        "up": {"uv": [1, 1, 15, 15], "texture": "#plate", "rotation": 180},
+        "down": {"uv": [1, 1, 15, 15], "texture": "#plate", "cullface": "down"}
+      }
+    },
+    {
+      "name": "steak",
+      "from": [5, 2, 3],
+      "to": [6, 5, 9],
+      "faces": {
+        "north": {"uv": [7, 7, 8, 10], "texture": "#food"},
+        "east": {"uv": [6, 10, 12, 13], "texture": "#food"},
+        "south": {"uv": [3, 7, 4, 10], "texture": "#food"},
+        "west": {"uv": [0, 10, 6, 13], "texture": "#food"},
+        "up": {"uv": [7, 0, 8, 6], "texture": "#food", "rotation": 180}
+      }
+    },
+    {
+      "name": "steak",
+      "from": [3, 2, 4],
+      "to": [5, 5, 9],
+      "faces": {
+        "north": {"uv": [8, 7, 10, 10], "texture": "#food"},
+        "south": {"uv": [1, 7, 3, 10], "texture": "#food"},
+        "west": {"uv": [0, 10, 5, 13], "texture": "#food"},
+        "up": {"uv": [8, 0, 10, 5], "texture": "#food", "rotation": 180}
+      }
+    },
+    {
+      "name": "steak",
+      "from": [2, 2, 5],
+      "to": [3, 5, 8],
+      "faces": {
+        "north": {"uv": [10, 7, 11, 10], "texture": "#food"},
+        "south": {"uv": [0, 7, 1, 10], "texture": "#food"},
+        "west": {"uv": [0, 10, 3, 13], "texture": "#food"},
+        "up": {"uv": [10, 1, 11, 4], "texture": "#food", "rotation": 180}
+      }
+    },
+    {
+      "name": "ichor_snow",
+      "from": [11, 2, 9],
+      "to": [14, 5, 12],
+      "faces": {
+        "north": {"uv": [3, 13, 6, 16], "texture": "#food"},
+        "east": {"uv": [6, 13, 9, 16], "texture": "#food"},
+        "south": {"uv": [3, 13, 6, 16], "texture": "#food"},
+        "west": {"uv": [6, 13, 9, 16], "texture": "#food"},
+        "up": {"uv": [11, 3, 14, 6], "texture": "#food", "rotation": 180}
+      }
+    },
+    {
+      "name": "blubby_berry",
+      "from": [3, 2, 2],
+      "to": [5, 4, 4],
+      "faces": {
+        "north": {"uv": [14, 2, 16, 4], "texture": "#food"},
+        "east": {"uv": [14, 4, 16, 6], "texture": "#food"},
+        "west": {"uv": [14, 4, 16, 6], "texture": "#food"},
+        "up": {"uv": [14, 0, 16, 2], "texture": "#food", "rotation": 180}
+      }
+    }
+  ]
+}

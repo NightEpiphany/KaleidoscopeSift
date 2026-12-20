@@ -1,0 +1,22 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "plate": "kaleidoscope_cookery:block/plate",
+    "particle": "#plate"
+  },
+  "elements": [
+    {
+      "name": "wooden_plate",
+      "from": [1, 0, 1],
+      "to": [15, 2, 15],
+      "faces": {
+        "north": {"uv": [1, 2, 15, 0], "texture": "#plate"},
+        "east": {"uv": [1, 2, 15, 0], "texture": "#plate"},
+        "south": {"uv": [1, 2, 15, 0], "texture": "#plate"},
+        "west": {"uv": [1, 2, 15, 0], "texture": "#plate"},
+        "up": {"uv": [1, 1, 15, 15], "texture": "#plate"},
+        "down": {"uv": [1, 1, 15, 15], "texture": "#plate", "cullface": "down"}
+      }
+    }
+  ]
+}

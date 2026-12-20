@@ -1,7 +1,12 @@
 package com.moigferdsrte.kaleidoscopesift.init;
 
+import com.github.ysbbbbbb.kaleidoscopecookery.block.decoration.PlateBlock;
 import com.github.ysbbbbbb.kaleidoscopecookery.block.drink.TeacupBlock;
+import com.github.ysbbbbbb.kaleidoscopecookery.block.food.FoodBiteBlock;
+import com.github.ysbbbbbb.kaleidoscopecookery.block.food.FoodBiteOneByTwoBlock;
 import com.github.ysbbbbbb.kaleidoscopecookery.block.kitchen.StoveBlock;
+import com.github.ysbbbbbb.kaleidoscopecookery.init.registry.FoodBiteRegistry;
+import com.github.ysbbbbbb.kaleidoscopecookery.init.registry.PlateRegistry;
 import com.github.ysbbbbbb.kaleidoscopecookery.init.registry.TeacupRegistry;
 import com.github.ysbbbbbb.kaleidoscopetavern.block.brew.DrinkBlock;
 import com.github.ysbbbbbb.kaleidoscopetavern.block.mixology.CocktailBlock;
@@ -11,8 +16,11 @@ import com.moigferdsrte.kaleidoscopesift.block.feast.EightNoteFeastBlock;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.effect.MobEffectInstance;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.LiquidBlock;
@@ -23,11 +31,22 @@ import net.minecraft.world.level.material.PushReaction;
 import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.shapes.VoxelShape;
 
+import java.util.LinkedHashMap;
+import java.util.Map;
 import java.util.function.Function;
+import java.util.function.Supplier;
 
 import static com.moigferdsrte.kaleidoscopesift.KaleidoscopeSift.id;
 
 public final class KSBlock {
+    private static final Map<Identifier, PlateRegistry.PlateData> PLATES = LinkedHashMap.newLinkedHashMap(2);
+    public static final PlateBlock STEAMED_CHARD_ROLL_PLATE = plate("steamed_chard_roll_plate", () -> KSItem.STEAMED_CHARD_ROLL);
+    public static final PlateBlock CORAL_SHORTCAKE_PLATE = plate("coral_shortcake_plate", () -> KSItem.CORAL_SHORTCAKE);
+
+    public static final FoodBiteBlock RIFT_SNOW_STEAK = dish("rift_snow_steak", KSFood.RIFT_SNOW_STEAK);
+    public static final FoodBiteBlock CHARD_WRAPPED_SLABBER = dish("chard_wrapped_slabber", KSFood.CHARD_WRAPPED_SLABBER);
+    public static final FoodBiteBlock SAUCER_BERRY_PANCAKES = dish("saucer_berry_pancakes", KSFood.SAUCER_BERRY_PANCAKES);
+
     static final TeacupRegistry.TeacupData WHISPER_TEA_DATA = TeacupRegistry.TeacupData.create(4)
             .addEffect(() -> new MobEffectInstance(KSEffect.TIDE_SENSE, 180 * 20));
     public static final TeacupBlock WHISPER_TEA = block("whisper_tea", BlockBehaviour.Properties.of(),
@@ -59,10 +78,37 @@ public final class KSBlock {
         ModBlocks.DRINK_BE.addValidBlock(WATCHKEEPERS_BLUE);
     }
 
+    public static void registerPlateData() {
+        PLATES.forEach(new PlateRegistry()::registerPlateData);
+    }
+
     private static <T extends Block> T block(String name, BlockBehaviour.Properties properties,
                                              Function<BlockBehaviour.Properties, T> factory) {
         var key = ResourceKey.create(Registries.BLOCK, id(name));
         return Registry.register(BuiltInRegistries.BLOCK, key, factory.apply(properties.setId(key)));
+    }
+
+    private static PlateBlock plate(String name, Supplier<Item> serving) {
+        var data = PlateRegistry.PlateData.create(4).setServingItems(serving)
+                .setLootItem(Items.BOWL).setSoundType(SoundType.DECORATED_POT);
+        PLATES.put(id(name), data);
+        return block(name, BlockBehaviour.Properties.of(), properties ->
+                new PlateBlock(data.getMaxCount(), data.getServingItems(), properties, data.soundType()));
+    }
+
+    private static FoodBiteBlock dish(String name, FoodBiteRegistry.FoodData data) {
+        var properties = BlockBehaviour.Properties.of().forceSolidOn().instabreak().mapColor(MapColor.WOOD)
+                .sound(data.soundType()).pushReaction(PushReaction.POPPED).noOcclusion();
+        return block(name, properties, settings -> {
+            var dish = switch (data.blockType()) {
+                case SINGLE -> new FoodBiteBlock(settings, data.blockFood(), data.blockConsumable(),
+                        data.maxBites(), data.animateTick());
+                case ONE_BY_TWO -> new FoodBiteOneByTwoBlock(settings, data.blockFood(), data.blockConsumable(),
+                        data.maxBites(), data.animateTick());
+            };
+            var shape = data.getAABB();
+            return shape == null ? dish : dish.setAABB(shape);
+        });
     }
 
     private static DrinkBlock bottle(String name, VoxelShape... shapes) {

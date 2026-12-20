@@ -1,0 +1,18 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "ingredients": [
+    "the_sift:raw_slabber_meat",
+    "the_sift:raw_slabber_meat",
+    "the_sift:raw_slabber_meat",
+    "kaleidoscope_sift:raw_chard_roll",
+    "kaleidoscope_sift:raw_chard_roll",
+    "kaleidoscope_sift:raw_chard_roll"
+  ],
+  "carrier": "minecraft:bowl",
+  "stir_fry_count": 2,
+  "time": 160,
+  "result": {
+    "id": "kaleidoscope_sift:chard_wrapped_slabber",
+    "count": 1
+  }
+}

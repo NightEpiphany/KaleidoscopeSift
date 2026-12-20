@@ -1,0 +1,49 @@
+{
+  "ambientocclusion": false,
+  "textures": {
+    "food": "kaleidoscope_sift:block/plate/steamed_chard_roll",
+    "particle": "kaleidoscope_cookery:block/porcelain_plate"
+  },
+  "elements": [
+    {
+      "name": "chard_leaf",
+      "from": [7, 6, 4],
+      "to": [9, 7, 12],
+      "rotation": {"angle": -67.5, "axis": "y", "origin": [8, 6, 8]},
+      "faces": {
+        "north": {"uv": [9, 3, 11, 4], "texture": "#food"},
+        "east": {"uv": [0, 7, 8, 8], "texture": "#food"},
+        "south": {"uv": [13, 3, 15, 4], "texture": "#food"},
+        "west": {"uv": [8, 7, 16, 8], "texture": "#food"},
+        "down": {"uv": [8, 8, 16, 10], "texture": "#food", "rotation": 90}
+      }
+    },
+    {
+      "name": "steamed_chard_roll",
+      "from": [6, 7, 4],
+      "to": [10, 9, 12],
+      "rotation": {"angle": -67.5, "axis": "y", "origin": [8, 7, 8]},
+      "faces": {
+        "north": {"uv": [8, 1, 12, 3], "texture": "#food"},
+        "east": {"uv": [0, 5, 8, 7], "texture": "#food"},
+        "south": {"uv": [12, 1, 16, 3], "texture": "#food"},
+        "west": {"uv": [8, 5, 16, 7], "texture": "#food"},
+        "up": {"uv": [0, 0, 8, 4], "texture": "#food", "rotation": 90},
+        "down": {"uv": [0, 8, 8, 12], "texture": "#food", "rotation": 90}
+      }
+    },
+    {
+      "name": "chard_leaf",
+      "from": [7, 9, 4],
+      "to": [9, 10, 12],
+      "rotation": {"angle": -67.5, "axis": "y", "origin": [8, 9, 8]},
+      "faces": {
+        "north": {"uv": [9, 0, 11, 1], "texture": "#food"},
+        "east": {"uv": [0, 4, 8, 5], "texture": "#food"},
+        "south": {"uv": [13, 0, 15, 1], "texture": "#food"},
+        "west": {"uv": [8, 4, 16, 5], "texture": "#food"},
+        "up": {"uv": [0, 1, 8, 3], "texture": "#food", "rotation": 90}
+      }
+    }
+  ]
+}

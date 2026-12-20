@@ -1,0 +1,18 @@
+{
+  "type": "kaleidoscope_cookery:pot",
+  "ingredients": [
+    "kaleidoscope_cookery:flour",
+    "kaleidoscope_cookery:flour",
+    "#minecraft:eggs",
+    "kaleidoscope_sift:saucer_petal",
+    "the_sift:blubby_berries",
+    "minecraft:sugar"
+  ],
+  "carrier": "minecraft:bowl",
+  "stir_fry_count": 3,
+  "time": 280,
+  "result": {
+    "id": "kaleidoscope_sift:saucer_berry_pancakes",
+    "count": 1
+  }
+}

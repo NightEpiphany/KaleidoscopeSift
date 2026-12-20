@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "kaleidoscope_sift:coral_shortcake",
+    "kaleidoscope_sift:coral_shortcake",
+    "kaleidoscope_sift:coral_shortcake",
+    "kaleidoscope_sift:coral_shortcake",
+    "minecraft:bowl"
+  ],
+  "result": {
+    "id": "kaleidoscope_sift:coral_shortcake_plate",
+    "count": 1
+  }
+}

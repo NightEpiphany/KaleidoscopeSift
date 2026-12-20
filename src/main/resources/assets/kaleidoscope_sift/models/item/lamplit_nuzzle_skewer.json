@@ -1,5 +1,5 @@
 {
-  "parent": "minecraft:item/generated",
+  "parent": "minecraft:item/handheld_skewer",
   "textures": {
     "layer0": "kaleidoscope_sift:item/lamplit_nuzzle_skewer"
   }

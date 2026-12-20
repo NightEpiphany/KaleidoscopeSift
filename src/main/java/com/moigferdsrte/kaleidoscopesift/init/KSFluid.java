@@ -8,7 +8,6 @@ import net.minecraft.world.level.material.FlowingFluid;
 import static com.moigferdsrte.kaleidoscopesift.KaleidoscopeSift.id;
 
 public final class KSFluid {
-    // The block and bucket are registered after both fluid variants.
     public static final FlowingFluid BLUBBY_JUICE = new JuiceFluid.Still(
             () -> KSFluid.FLOWING_BLUBBY_JUICE, () -> KSFluid.BLUBBY_JUICE,
             () -> KSItem.BLUBBY_JUICE_BUCKET, () -> KSBlock.BLUBBY_JUICE);

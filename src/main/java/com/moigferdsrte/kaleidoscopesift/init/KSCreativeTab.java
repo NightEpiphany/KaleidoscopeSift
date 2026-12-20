@@ -22,7 +22,7 @@ public final class KSCreativeTab {
                 .toList();
         Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, id("menu"), FabricCreativeModeTab.builder()
                 .title(Component.translatable("itemGroup.kaleidoscope_sift"))
-                .icon(() -> new ItemStack(KSItem.EIGHT_NOTE_FEAST))
+                .icon(() -> new ItemStack(KSItem.DRIED_BLUBBY_BERRIES))
                 .displayItems((parameters, output) -> {
                     for (Item item : menu) {
                         output.accept(item instanceof DrinkBlockItem
