@@ -25,16 +25,13 @@
 			"com.moigferdsrte.kaleidoscopesift.compat.jei.ModJeiPlugin"
 		]
 	},
-	"mixins": [
-		"kaleidoscope_sift.mixins.json"
-	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.3",
+		"minecraft": "~26.4.1",
 		"java": ">=25",
-		"fabric-api": ">=0.170.0",
-		"kaleidoscope_cookery": ">=1.7.0.4-fabric",
-		"kaleidoscope_tavern": ">=1.2.0.16-fabric",
-		"the_sift": ">=2.0.6"
+		"fabric-api": ">=0.170.1",
+		"kaleidoscope_cookery": ">=1.8.0.1-fabric",
+		"kaleidoscope_tavern": ">=1.2.0.18-fabric",
+		"the_sift": ">=2.0.7"
 	}
 }

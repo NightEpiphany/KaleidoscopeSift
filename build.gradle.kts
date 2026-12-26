@@ -48,15 +48,17 @@ dependencies {
 	if (providers.gradleProperty("withDimensionAddons").orNull == "true") {
 		// Both dimension addons reference IConfigSpec during initialization.
 		runtimeOnly("fuzs.forgeconfigapiport:forgeconfigapiport-fabric:${providers.gradleProperty("forge_config_api_version").get()}")
-		runtimeOnly("maven.modrinth:kaleidoscope-nether-refabricated:${providers.gradleProperty("kaleidoscope_nether_version").get()}-fabric+mc${providers.gradleProperty("minecraft_version").get()}")
+		providers.gradleProperty("kaleidoscope_nether_version").orNull?.let { netherVersion ->
+			runtimeOnly("maven.modrinth:kaleidoscope-nether-refabricated:$netherVersion-fabric+mc${providers.gradleProperty("minecraft_version").get()}")
+		}
 		runtimeOnly("maven.modrinth:kaleidoscope-end-refabricated:${providers.gradleProperty("kaleidoscope_end_version").get()}-fabric+mc${providers.gradleProperty("minecraft_version").get()}")
 	}
 	implementation("net.fabricmc.fabric-api:fabric-api:${providers.gradleProperty("fabric_api_version").get()}")
 	// Mezz config
-	implementation("maven.modrinth:7tEfOcA7:OHxIqd3B")
+	implementation("maven.modrinth:7tEfOcA7:KqcEYBc0")
 	implementation("mezz.jei:jei-${providers.gradleProperty("jei_version").get()}")
 	// Mielon's The Sift
-	implementation("maven.modrinth:j0IfTxBq:sxrrgx8l")
+	implementation("maven.modrinth:j0IfTxBq:Iezx3LfZ")
 	implementation("com.geckolib:geckolib-fabric-${providers.gradleProperty("minecraft_version").get()}:${providers.gradleProperty("gekcolib_version").get()}")
 }
 

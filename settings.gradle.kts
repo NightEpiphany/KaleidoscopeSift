@@ -14,4 +14,4 @@ pluginManagement {
 }
 
 // Should match your modid
-rootProject.name = "KS-26.3-fabric"
+rootProject.name = "KS-26.4.1-fabric"

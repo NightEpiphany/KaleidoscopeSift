@@ -1,6 +1,7 @@
 package com.moigferdsrte.kaleidoscopesift.item;
 
 import com.github.ysbbbbbb.kaleidoscopetavern.block.brew.DrinkBlock;
+import com.github.ysbbbbbb.kaleidoscopetavern.init.ModDispenseBehaviors;
 import com.github.ysbbbbbb.kaleidoscopetavern.item.DrinkBlockItem;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.item.context.BlockPlaceContext;
@@ -10,7 +11,7 @@ import org.jspecify.annotations.NonNull;
 
 public class SiftBottleItem extends DrinkBlockItem {
     public SiftBottleItem(Block block, Properties properties) {
-        super(block, properties);
+        super(block, properties.dispensed(ModDispenseBehaviors.BOTTLE));
     }
 
     @Override

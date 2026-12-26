@@ -5,7 +5,6 @@ import com.github.ysbbbbbb.kaleidoscopecookery.init.registry.FoodBiteRegistry;
 import com.github.ysbbbbbb.kaleidoscopecookery.item.BowlFoodOnlyItem;
 import com.github.ysbbbbbb.kaleidoscopecookery.item.FoodWithEffectsItem;
 import com.github.ysbbbbbb.kaleidoscopecookery.item.TeacupItem;
-import com.github.ysbbbbbb.kaleidoscopetavern.block.dispenser.BottleBlockDispenseBehavior;
 import com.github.ysbbbbbb.kaleidoscopetavern.item.CocktailBlockItem;
 import com.moigferdsrte.kaleidoscopesift.item.SiftBottleItem;
 import com.moigferdsrte.kaleidoscopesift.item.SiftDishItem;
@@ -27,7 +26,6 @@ import net.minecraft.world.item.component.Consumable;
 import net.minecraft.world.item.component.Consumables;
 import net.minecraft.world.item.component.ItemLore;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.DispenserBlock;
 
 import java.util.List;
 import java.util.function.BiFunction;
@@ -101,9 +99,6 @@ public final class KSItem {
     }
 
     public static void register() {
-        DispenserBlock.registerBehavior(WHISPER_GREEN, new BottleBlockDispenseBehavior());
-        DispenserBlock.registerBehavior(CORAL_ROSE, new BottleBlockDispenseBehavior());
-        DispenserBlock.registerBehavior(WATCHKEEPERS_BLUE, new BottleBlockDispenseBehavior());
     }
 
     private static Item item(String name, Function<Item.Properties, Item> factory) {
@@ -117,7 +112,7 @@ public final class KSItem {
 
     private static BlockItem blockItem(Block block, BiFunction<Block, Item.Properties, BlockItem> factory,
                                        Item.Properties properties) {
-        var key = ResourceKey.create(Registries.ITEM, block.builtInRegistryHolder().key().identifier());
+        var key = ResourceKey.create(Registries.ITEM, BuiltInRegistries.BLOCK.getKey(block));
         var item = factory.apply(block, properties.setId(key).useBlockDescriptionPrefix());
         item.registerBlocks(Item.BY_BLOCK, item);
         return Registry.register(BuiltInRegistries.ITEM, key, item);
@@ -128,7 +123,7 @@ public final class KSItem {
     }
 
     private static BlockItem plate(Block block) {
-        var key = block.builtInRegistryHolder().key().identifier().toLanguageKey("tooltip", "maxim");
+        var key = BuiltInRegistries.BLOCK.getKey(block).toLanguageKey("tooltip", "maxim");
         return blockItem(block, BlockItem::new, new Item.Properties().component(DataComponents.LORE, lore(
                 Component.translatable(key).withStyle(ChatFormatting.DARK_GRAY, ChatFormatting.ITALIC))));
     }

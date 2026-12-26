@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "kaleidoscope_sift_test",
+  "version": "1.0.0",
+  "entrypoints": {
+    "fabric-gametest": [
+      "com.moigferdsrte.kaleidoscopesift.TavernGameTests"
+    ],
+    "fabric-client-gametest": [
+      "com.moigferdsrte.kaleidoscopesift.SiftClientGameTests"
+    ]
+  }
+}

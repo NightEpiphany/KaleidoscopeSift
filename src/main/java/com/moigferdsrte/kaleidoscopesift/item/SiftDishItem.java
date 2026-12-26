@@ -5,6 +5,7 @@ import com.github.ysbbbbbb.kaleidoscopecookery.config.ConfigGetter;
 import com.github.ysbbbbbb.kaleidoscopecookery.item.quality.QualityFoodComponents;
 import com.github.ysbbbbbb.kaleidoscopecookery.item.quality.QualityUtils;
 import net.minecraft.ChatFormatting;
+import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.network.chat.CommonComponents;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
@@ -32,7 +33,7 @@ public final class SiftDishItem extends BlockItem implements ICustomEatEffect {
     public SiftDishItem(Block block, Properties properties, FoodProperties food, Consumable consumable) {
         super(block, properties.stacksTo(16).usingConvertsTo(Items.BOWL).food(food, consumable));
         qualityComponents = new QualityFoodComponents(food, consumable);
-        maximKey = block.builtInRegistryHolder().key().identifier().toLanguageKey("tooltip", "maxim");
+        maximKey = BuiltInRegistries.BLOCK.getKey(block).toLanguageKey("tooltip", "maxim");
     }
 
     @Override

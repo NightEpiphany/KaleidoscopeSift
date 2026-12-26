@@ -18,7 +18,7 @@ import static com.moigferdsrte.kaleidoscopesift.KaleidoscopeSift.id;
 public final class KaleidoscopeSiftClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
-        FluidRenderingRegistry.register(KSFluid.BLUBBY_JUICE, KSFluid.FLOWING_BLUBBY_JUICE,
+        FluidRenderingRegistry.register(KSFluid.BLUBBY_JUICE,
                 new FluidModel.Unbaked(new Material(id("block/blubby_juice_still")),
                         new Material(id("block/blubby_juice_flow")), null, null));
 

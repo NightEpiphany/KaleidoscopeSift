@@ -24,7 +24,7 @@ import net.minecraft.world.item.Items;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.LiquidBlock;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.material.MapColor;
 import net.minecraft.world.level.material.PushReaction;
@@ -62,11 +62,11 @@ public final class KSBlock {
     public static final CocktailBlock RIFT_SUNSET = block("rift_sunset", BlockBehaviour.Properties.of(), CocktailBlock::new);
 
     public static final SiftStoveBlock SIFT_STOVE = block("sift_stove",
-            BlockBehaviour.Properties.of().mapColor(MapColor.DEEPSLATE).sound(SoundType.DEEPSLATE_BRICKS)
+            BlockBehaviour.Properties.of().mapColor(MapColor.DEEPSLATE).sound(BlockSoundSets.DEEPSLATE_BRICKS)
                     .requiresCorrectToolForDrops().strength(1.5F, 6.0F).randomTicks()
                     .lightLevel(state -> state.getValue(StoveBlock.LIT) ? 13 : 0), SiftStoveBlock::new);
     public static final EightNoteFeastBlock EIGHT_NOTE_FEAST = block("eight_note_feast",
-            BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK).sound(SoundType.WOOD)
+            BlockBehaviour.Properties.of().mapColor(MapColor.COLOR_BLACK).sound(BlockSoundSets.WOOD)
                     .noOcclusion().strength(0.7F).pushReaction(PushReaction.POPPED), EightNoteFeastBlock::new);
 
     private KSBlock() {
@@ -90,7 +90,7 @@ public final class KSBlock {
 
     private static PlateBlock plate(String name, Supplier<Item> serving) {
         var data = PlateRegistry.PlateData.create(4).setServingItems(serving)
-                .setLootItem(Items.BOWL).setSoundType(SoundType.DECORATED_POT);
+                .setLootItem(Items.BOWL).setSoundType(BlockSoundSets.DECORATED_POT);
         PLATES.put(id(name), data);
         return block(name, BlockBehaviour.Properties.of(), properties ->
                 new PlateBlock(data.getMaxCount(), data.getServingItems(), properties, data.soundType()));
@@ -112,8 +112,8 @@ public final class KSBlock {
     }
 
     private static DrinkBlock bottle(String name, VoxelShape... shapes) {
-        var key = id(name);
-        return Registry.register(BuiltInRegistries.BLOCK, key, new DrinkBlock(key.toString(), shapes.length, shapes));
+        var key = ResourceKey.create(Registries.BLOCK, id(name));
+        return Registry.register(BuiltInRegistries.BLOCK, key, new DrinkBlock(key, shapes.length, shapes));
     }
 
     private static DrinkBlock bottle(String name, int width, int height) {
