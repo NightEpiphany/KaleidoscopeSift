@@ -58,7 +58,7 @@ dependencies {
 	implementation("maven.modrinth:7tEfOcA7:KqcEYBc0")
 	implementation("mezz.jei:jei-${providers.gradleProperty("jei_version").get()}")
 	// Mielon's The Sift
-	implementation("maven.modrinth:j0IfTxBq:Iezx3LfZ")
+	implementation("maven.modrinth:j0IfTxBq:PRCcatAv")
 	implementation("com.geckolib:geckolib-fabric-${providers.gradleProperty("minecraft_version").get()}:${providers.gradleProperty("gekcolib_version").get()}")
 }
 
